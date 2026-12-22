@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "mercenary_lol_mod",
+	"version": "${version}",
+	"name": "mercenary_lol_mod",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/mercenary_lol_mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"mercenarylol.mercenary_lol_mod.Mercenary_lol_mod"
+		],
+		"client": [
+			"mercenarylol.mercenary_lol_mod.client.Mercenary_lol_modClient"
+		]
+	},
+	"mixins": [
+		"mercenary_lol_mod.mixins.json",
+		{
+			"config": "mercenary_lol_mod.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
