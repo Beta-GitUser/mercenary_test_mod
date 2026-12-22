@@ -1,30 +1,32 @@
 package mercenarylol.mercenary_lol_mod;
 
 import net.fabricmc.api.ModInitializer;
+// NOTE: VS Code will yell about missing imports for Item, Registry, etc.
+// Use Alt + Enter (or the lightbulb) to let it auto-import net.minecraft.* classes!
 
+import net.minecraft.item.Item;
+import net.minecraft.registry.Registries;
+import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 public class Mercenary_lol_mod implements ModInitializer {
-	public static final String MOD_ID = "mercenary_lol_mod";
-
-	// This logger is used to write text to the console and the log file.
-	// It is considered best practice to use your mod id as the logger's name.
-	// That way, it's clear which mod wrote info, warnings, and errors.
+    public static final String MOD_ID = "mercenary_lol_mod";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
-	@Override
-	public void onInitialize() {
-		// This code runs as soon as Minecraft is in a mod-load-ready state.
-		// However, some things (like resources) may still be uninitialized.
-		// Proceed with mild caution.
+    public static final Item test_item = new Item(new Item.Settings());
 
-		LOGGER.info("Hello Fabric world!");
-	}
 
-	public static Identifier id(String path) {
-		return new Identifier(MOD_ID, path);
+	@Override public void onInitialize() {
+        LOGGER.info("thanks gemini, i guess");
+        // TODO 2: Register it into Minecraft's global item table.
+		// Needs 3 arguments:
+		//   1. The target registry: Registries.ITEM
+		//   2. The unique key: new Identifier(MOD_ID, "your_item_id")
+		//   3. The item instance you created in TODO 1
+		// Hint: Registry.register(..., ..., ...);
+		/* FILL IN HERE */
 	}
 }
