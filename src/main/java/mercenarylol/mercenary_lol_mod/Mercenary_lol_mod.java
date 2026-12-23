@@ -28,5 +28,6 @@ public class Mercenary_lol_mod implements ModInitializer {
 		//   3. The item instance you created in TODO 1
 		// Hint: Registry.register(..., ..., ...);
 		/* FILL IN HERE */
+		Registry.register(Registries.ITEM, new Identifier(MOD_ID, "test_item"), test_item);
 	}
 }
