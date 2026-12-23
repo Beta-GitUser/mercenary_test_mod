@@ -1,8 +1,8 @@
 # mercenary_lol_mod
 
-## Setup
+## THE do whatever mod
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+targets mc 1.20.1 fabric
 
 ## License
 
